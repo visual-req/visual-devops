@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="360" viewBox="0 0 980 360">
+  <defs>
+    <style>
+      .bg{fill:#ffffff}
+      .title{fill:#111111;font:700 18px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+      .text{fill:#333333;font:14px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+      .card{fill:#ffffff;stroke:#111111;stroke-width:1}
+      .layerA{fill:#f5f5f5;stroke:#111111;stroke-width:1}
+      .layerB{fill:#ededed;stroke:#111111;stroke-width:1}
+      .layerC{fill:#e5e5e5;stroke:#111111;stroke-width:1}
+      .layerTitle{fill:#111111;font:700 14px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+      .mono{fill:#111111;font:13px ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace}
+      .arrow{stroke:#111111;stroke-width:2;fill:none;marker-end:url(#m)}
+    </style>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#111111"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="980" height="360" rx="18"/>
+  <text class="title" x="28" y="44">配置分层：非敏感配置 vs. 敏感信息</text>
+  <text class="text" x="28" y="70">原则：密钥不落盘；config.yaml 保存可分享/可版本化的参数</text>
+
+  <rect class="card" x="28" y="96" width="924" height="236" rx="16"/>
+
+  <rect class="layerA" x="70" y="130" width="840" height="56" rx="14"/>
+  <text class="layerTitle" x="92" y="162">非敏感配置（版本化）</text>
+  <text class="mono" x="300" y="162">skills/devops-push-scan/config.yaml</text>
+
+  <rect class="layerB" x="70" y="202" width="840" height="56" rx="14"/>
+  <text class="layerTitle" x="92" y="234">敏感信息（仅环境变量）</text>
+  <text class="mono" x="300" y="234">JENKINS_API_TOKEN / SONAR_TOKEN</text>
+
+  <rect class="layerC" x="70" y="274" width="840" height="40" rx="14"/>
+  <text class="layerTitle" x="92" y="300">运行时合并</text>
+  <text class="text" x="300" y="300">API 服务读取 config.yaml + 读取环境变量 → 对接 Jenkins / SonarQube</text>
+
+  <path class="arrow" d="M 490 186 L 490 202"/>
+  <path class="arrow" d="M 490 258 L 490 274"/>
+</svg>

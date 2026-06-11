@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="420" viewBox="0 0 980 420">
+  <defs>
+    <style>
+      .bg{fill:#ffffff}
+      .title{fill:#111111;font:700 18px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+      .text{fill:#333333;font:14px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+      .mono{fill:#111111;font:13px ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace}
+      .box{fill:#ffffff;stroke:#111111;stroke-width:1}
+      .boxA{fill:#f5f5f5;stroke:#111111;stroke-width:1}
+      .boxB{fill:#ededed;stroke:#111111;stroke-width:1}
+      .boxC{fill:#e5e5e5;stroke:#111111;stroke-width:1}
+      .boxTitle{fill:#111111;font:700 14px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+      .arrow{stroke:#111111;stroke-width:2;fill:none;marker-end:url(#m)}
+      .label{fill:#333333;font:12px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+    </style>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#111111"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="980" height="420" rx="18"/>
+  <text class="title" x="28" y="44">审计能力概览</text>
+  <text class="text" x="28" y="70">以“制品、配置、配置管理系统”的变更链路为主线，关联到扫描与发布结果</text>
+
+  <rect class="box" x="28" y="96" width="924" height="296" rx="16"/>
+
+  <rect class="boxA" x="60" y="134" width="260" height="110" rx="16"/>
+  <text class="boxTitle" x="82" y="166">制品仓库审计</text>
+  <text class="text" x="82" y="192">产物：jar / image</text>
+  <text class="text" x="82" y="214">事件：upload / download</text>
+  <text class="mono" x="82" y="236">repo + version + actor</text>
+
+  <rect class="boxB" x="360" y="134" width="260" height="110" rx="16"/>
+  <text class="boxTitle" x="382" y="166">配置文件审计</text>
+  <text class="text" x="382" y="192">对象：config.yaml</text>
+  <text class="text" x="382" y="214">记录：diff / author / time</text>
+  <text class="mono" x="382" y="236">commit + change reason</text>
+
+  <rect class="boxC" x="660" y="134" width="260" height="110" rx="16"/>
+  <text class="boxTitle" x="682" y="166">配置管理系统审计</text>
+  <text class="text" x="682" y="192">对象：配置项/发布单</text>
+  <text class="text" x="682" y="214">链路：审批/灰度/回滚</text>
+  <text class="mono" x="682" y="236">audit log / history</text>
+
+  <rect class="box" x="220" y="280" width="540" height="86" rx="16"/>
+  <text class="boxTitle" x="242" y="312">统一关联视图</text>
+  <text class="text" x="242" y="336">把“制品版本 + 配置版本 + 扫描结果 + 发布结果”按时间线/变更单关联展示</text>
+
+  <path class="arrow" d="M 190 244 C 220 260, 250 270, 290 280"/>
+  <path class="arrow" d="M 490 244 C 490 260, 490 270, 490 280"/>
+  <path class="arrow" d="M 790 244 C 760 260, 730 270, 690 280"/>
+
+  <text class="label" x="60" y="114">建议输出字段：who / when / what / where / result</text>
+</svg>

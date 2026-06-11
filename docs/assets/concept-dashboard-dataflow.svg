@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="420" viewBox="0 0 980 420">
+  <defs>
+    <style>
+      .bg{fill:#ffffff}
+      .title{fill:#111111;font:700 18px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+      .text{fill:#333333;font:14px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+      .mono{fill:#111111;font:13px ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace}
+      .box{fill:#ffffff;stroke:#111111;stroke-width:1}
+      .box2{fill:#f5f5f5;stroke:#111111;stroke-width:1}
+      .box3{fill:#ededed;stroke:#111111;stroke-width:1}
+      .box4{fill:#e5e5e5;stroke:#111111;stroke-width:1}
+      .boxTitle{fill:#111111;font:700 14px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+      .arrow{stroke:#111111;stroke-width:2;fill:none;marker-end:url(#m)}
+    </style>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#111111"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="980" height="420"/>
+  <text class="title" x="28" y="44">Dashboard 数据流</text>
+  <text class="text" x="28" y="70">前端通过 /api 获取数据；API 服务读取 config.yaml 并执行 git 命令/调用外部系统</text>
+
+  <rect class="box2" x="58" y="118" width="320" height="108" rx="16"/>
+  <text class="boxTitle" x="80" y="150">Vue UI（Ant Design Vue）</text>
+  <text class="mono" x="80" y="176">http://localhost:5173</text>
+  <text class="text" x="80" y="202">GET /api/*</text>
+
+  <rect class="box" x="430" y="100" width="492" height="144" rx="16"/>
+  <text class="boxTitle" x="452" y="132">API 服务（Python）</text>
+  <text class="mono" x="452" y="158">backend/app.py</text>
+  <text class="text" x="452" y="184">读取：skills/devops-push-scan/config.yaml</text>
+  <text class="text" x="452" y="208">环境变量：JENKINS_API_TOKEN / SONAR_TOKEN</text>
+
+  <rect class="box3" x="58" y="270" width="260" height="108" rx="16"/>
+  <text class="boxTitle" x="80" y="302">Git（本机命令）</text>
+  <text class="mono" x="80" y="328">git log / git graph</text>
+
+  <rect class="box4" x="346" y="270" width="286" height="108" rx="16"/>
+  <text class="boxTitle" x="368" y="302">Jenkins（HTTP API）</text>
+  <text class="mono" x="368" y="328">lastBuild/api/json</text>
+
+  <rect class="box4" x="664" y="270" width="258" height="108" rx="16"/>
+  <text class="boxTitle" x="686" y="302">SonarQube（可选）</text>
+  <text class="mono" x="686" y="328">quality gate / measures</text>
+
+  <path class="arrow" d="M 378 170 L 430 170"/>
+  <path class="arrow" d="M 580 244 L 220 270"/>
+  <path class="arrow" d="M 630 244 L 488 270"/>
+  <path class="arrow" d="M 760 244 L 792 270"/>
+
+  <text class="text" x="58" y="406">说明：生产模式下 UI 会被构建到 dashboard/dist，并由 API 服务直接托管</text>
+</svg>

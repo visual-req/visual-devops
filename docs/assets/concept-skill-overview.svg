@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="320" viewBox="0 0 980 320">
+  <defs>
+    <style>
+      .bg{fill:#ffffff}
+      .card{fill:#ffffff;stroke:#111111;stroke-width:1}
+      .title{fill:#111111;font:700 18px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+      .text{fill:#333333;font:14px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+      .mono{fill:#111111;font:13px ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace}
+      .pill{fill:#f5f5f5;stroke:#111111;stroke-width:1}
+      .pillText{fill:#111111;font:600 13px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+      .arrow{stroke:#111111;stroke-width:2;fill:none;marker-end:url(#m)}
+    </style>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#111111"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="980" height="320" rx="18"/>
+
+  <text class="title" x="28" y="44">devops-push-scan：Skill 概览</text>
+  <text class="text" x="28" y="70">把“Git 推送 + Jenkins 扫描 +（可选）SonarQube 门禁读取”组合成可重复的 DevOps 动作</text>
+
+  <rect class="card" x="28" y="100" width="924" height="192" rx="16"/>
+
+  <rect class="pill" x="62" y="142" width="210" height="44" rx="12"/>
+  <text class="pillText" x="82" y="170">1) Git push</text>
+  <text class="mono" x="82" y="196">git push &lt;remote&gt; &lt;branch&gt;</text>
+
+  <path class="arrow" d="M 286 164 C 338 164, 338 164, 390 164"/>
+
+  <rect class="pill" x="390" y="142" width="260" height="44" rx="12"/>
+  <text class="pillText" x="410" y="170">2) Jenkins scan</text>
+  <text class="mono" x="410" y="196">job/.../buildWithParameters</text>
+
+  <path class="arrow" d="M 664 164 C 712 164, 712 164, 760 164"/>
+
+  <rect class="pill" x="760" y="142" width="160" height="44" rx="12"/>
+  <text class="pillText" x="780" y="170">3) SonarQube</text>
+  <text class="mono" x="780" y="196">quality gate / measures</text>
+
+  <text class="text" x="62" y="242">配置：skills/devops-push-scan/config.yaml</text>
+  <text class="text" x="62" y="266">密钥：仅通过环境变量（JENKINS_API_TOKEN / SONAR_TOKEN）</text>
+</svg>

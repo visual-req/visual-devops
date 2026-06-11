@@ -1,0 +1,29 @@
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+dashboard/node_modules/
+
+# Build outputs
+dashboard/dist/
+
+# Logs
+*.log
+/tmp/
+
+# Local runtime data
+work/
+
+# Service data
+infra/data/
+nexus-data/
+nexus-data-fresh-256/
+
+# IDE
+.idea/
+.vscode/
+.trae/
